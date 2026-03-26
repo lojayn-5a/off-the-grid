@@ -1,0 +1,38 @@
+html {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    background: black url("../img/egypt.gif") no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+    
+    color: #ffc400; 
+    font-family: 'Georgia', serif;
+    font-size: 4rem;
+    overflow-x: hidden;
+    
+    transition: transform 2s ease-in-out;
+    transform-origin: center center;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 2rem;
+    margin: 10% 4rem;
+}
+
+.grid-container div {
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+}
+
+.last {
+    padding-bottom: 1rem;
+    border-bottom: 3px solid #D4AF37;
+    grid-column: span 1; 
+}
